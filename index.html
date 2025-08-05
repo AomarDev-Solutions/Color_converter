@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Color Toolkit & Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🎨 Color Toolkit & Converter</h1>
+
+  <section class="generate">
+    <button onclick="generateRandomColors()">Generate Random Colors</button>
+    <div id="colorDisplay"></div>
+  </section>
+
+  <section class="convert">
+    <h2>Hex ↔ RGB Converter</h2>
+    <input type="text" id="hexInput" placeholder="#RRGGBB">
+    <button onclick="convertHexToRgb()">Convert to RGB</button>
+    <p id="rgbResult"></p>
+
+    <input type="text" id="rgbInput" placeholder="rgb(0, 0, 0)">
+    <button onclick="convertRgbToHex()">Convert to Hex</button>
+    <p id="hexResult"></p>
+  </section>
+
+  <script src="index.js"></script>
+</body>
+</html>
