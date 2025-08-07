@@ -32,3 +32,19 @@ section {
   border-radius: 5px;
   box-shadow: 0 0 3px rgba(0,0,0,0.2);
 }
+#clockContainer {
+  text-align: right;
+  padding: 10px 20px;
+  font-size: 1.4rem;
+  font-family: 'Courier New', Courier, monospace;
+  color: #222;
+  background-color: #f0f0f0;
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+#liveClock {
+  font-weight: bold;
+}
+

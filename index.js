@@ -17,12 +17,13 @@ function convertRgbToHex() {
     }
     let hex = '#';
 for(let i = 1; i <= 3; i++) {
-    let part = parseInt(match[i].toString(16))
+    let part = parseInt(match[i]).toString(16)
     if(part.length === 1 ) part = '0' + part;
     hex += part;
 }
 document.getElementById('hexResult').textContent = hex; 
 };
+
 
 
 //Convert Hex to RGB
@@ -35,7 +36,7 @@ function convertHexToRgb() {
     const r = parseInt(hex.slice(0, 2), 16) //#ff8800
     const g = parseInt(hex.slice(2, 4), 16)
     const b = parseInt(hex.slice(4, 6), 16)
-    document.getElementById('rgbResult').textContent = `rgb(${r}, ${g}, ${b})`
+    document.getElementById('rgbResult').textContent = `rgb(${r}, ${g}, ${b})`;
 
 }
 
@@ -54,10 +55,23 @@ function generateRandomColors() {
         const div = document.createElement('div');
         div.className = 'color-box';
         div.style.background = colors[i];
-        div.textContent = colors[i];
+       div.textContent = colors[i];
         display.append(div)
     }
 
 
 };
+
+function updateClock() {
+  const now = new Date();
+  const hours = now.getHours().toString().padStart(2, '0');
+  const minutes = now.getMinutes().toString().padStart(2, '0');
+  const seconds = now.getSeconds().toString().padStart(2, '0');
+
+  const currentTime = `${hours}:${minutes}:${seconds}`;
+  document.getElementById('liveClock').textContent = currentTime;
+}
+
+setInterval(updateClock, 1000);
+updateClock(); // Initialize immediately
 
